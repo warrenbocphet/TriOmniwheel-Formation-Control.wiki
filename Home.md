@@ -1,3 +1,4 @@
+
 # Preface
 Welcome to the TriOmniwheel Formation Control wiki!
 This is what I supposed to send my professor but for some reason I'm not feeling so anymore (and he never actually asks about it again).
@@ -23,17 +24,25 @@ The rover finding its position using dead reckoning (and **NOT** computer vision
 
 # Formation control algorithm
 ## Control vector
+![Alt Text](https://imgur.com/Q3NPsWy.png)
 
+![Alt Text](https://imgur.com/LpIUkpf.png)
 ## Control gain
-
+![Alt Text](https://imgur.com/NgPCKEp.png)
 ## Collision avoidance
+![Alt Text](https://imgur.com/QPZu1tU.png)
 
+![Alt Text](https://imgur.com/6KvUYeT.png)
 # Unmanned Ground Vehicle (UGV) platform 
 ## Dynamic model
-
+![Alt Text](https://imgur.com/8x2gEgi.png)
 ## Autonomous navigation
 
 # Future work
+There's so many things I want to do more with this project, but as finals slowly creeping towards, I have to stop. On top of my head there are 3 main things:
+- Resolve deadlock situations due to collision avoidance algorithm.
+- Increase accuracy for the omniwheels rover by adding an IMU sensor and Kalman filter.
+- Use computer vision and an overhead camera to track the position of each rovers. My supervisor keep telling me to use his expensive camera system but I refused, I like something cheap and more portable.
 
 # Reference
 [1] Fathian, Kaveh & Safaoui, Sleiman & Summers, Tyler & Gans, Nicholas. (2018). Robust Distributed Planar Formation Control for Higher-Order Holonomic and Nonholonomic Agents. 
